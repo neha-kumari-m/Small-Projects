@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html,body{
+    line-height: 1.4;
+    font-weight: 300;
+    font-family: "Roboto", sans-serif;
+}
+.container{
+    display: flex;
+}
+.main-container{
+    width: 100%;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding:10px;
+}
+.logo{
+    display: grid;
+    place-items: center;
+}
+.logo img{
+    width: 150px;
+}
+.center-nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.search{
+    display:flex;
+}
+.search input{
+    width: 600px;
+    padding:10px 20px;
+    border:1px solid #ccc;
+}
+.search button{
+    padding:0px 10px;
+    border:1px solid #ccc;
+}
+.mic{
+    background-color: #e8e7e7;
+    padding:5px ;
+    border-radius: 50%;
+    margin-left: 10px;
+    display: grid;
+    place-items: center;
+}
+.mic img{
+    width: 30px;
+}
+.side-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    margin-right: 50px;
+}
+.tags{
+    display: flex;
+    padding:10px;
+    gap:10px;
+    border-top: 1px solid #ccc;
+}
+.tag{
+    padding:5px 15px;
+    border:1px solid black;
+    border-radius: 15px;
+}
+.dark{
+    background-color: black;
+    color:white;
+}
+.light{
+    background-color: rgb(240,238,238);
+    border:1px solid #ccc;
+}
+aside{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+    padding:10px;
+}
+.side-icons{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.side-icons img{
+    width: 25px;
+}
+.side-icons p{
+    font-size: 12px;
+    margin-top: -5px;
+}
+.bars{
+    margin-top: 10px;
+}
+main{
+    min-height: 100vh;
+    background-color: rgb(240,238,238);
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+}
+.card{
+    padding:10px;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+}
+.card-content{
+    padding-top: 10px;
+    display: flex;
+    gap:10px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+.content h3{
+    font-size:14px;
+}
+.channel-name{
+    font-size: 12px;
+    font-weight: bold;
+}
+.channel-status{
+    display: flex;
+    gap:10px;
+    font-size:10px;
+}
